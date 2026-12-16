@@ -3,8 +3,8 @@
 HRFlow is a simple Human Resource Management System built using **HTML, Bootstrap,
 CSS, and JavaScript**.
 
-- Username: admin
-- Password: admin123
+- Username: admin@test.com
+- Password: Test1234!
 
 ## Features
 
